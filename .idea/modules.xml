@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/ML_Unsupervised--Netflix_Movies_And_TV_Show_Clustering-AlmaBetter-main.iml" filepath="$PROJECT_DIR$/.idea/ML_Unsupervised--Netflix_Movies_And_TV_Show_Clustering-AlmaBetter-main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/ML_Unsupervised--Netflix_Movies_And_TV_Show_Clustering.iml" filepath="$PROJECT_DIR$/.idea/ML_Unsupervised--Netflix_Movies_And_TV_Show_Clustering.iml" />
     </modules>
   </component>
 </project>
